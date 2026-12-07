@@ -719,3 +719,26 @@ footer a {
         transition: none !important;
     }
 }
+
+/* PROJECT CARD IMPROVEMENTS */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.tech-stack {
+    margin-top: 15px;
+}
+
+.project-link {
+    margin-top: auto;
+    padding-top: 20px;
+}
